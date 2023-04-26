@@ -5,5 +5,3 @@
 * Uses OPENWEATHERAPI for fetching city weather information at backend.
 * Mainly focused on API calls on backend and render it.
 * Shows temperature data of my home town (Varanasi).
-
-Link To User: [Go to app](https://animated-weather-app-node.herokuapp.com/)
